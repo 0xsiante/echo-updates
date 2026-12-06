@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 61,
-  "latestVersionName": "2.7.0",
-  "minRequiredVersionCode": 61,
-  "forceUpdate": false,
-  "apkUrl": "https://github.com/0xsiante/echo-updates/releases/download/v2.7.0/echo-v2.7.0.apk",
-  "sha256": "3add10c47e099d6a88ac73d6f9fb66864b5de2db12bf6db9e8c78ceae016bee9",
-  "changelog": "Initial Echo v2.7.0 release with compulsory update support."
+  "latestVersionCode": 62,
+  "latestVersionName": "2.8.0",
+  "minRequiredVersionCode": 62,
+  "forceUpdate": true,
+  "apkUrl": "https://github.com/0xsiante/echo-updates/releases/download/v2.8.0/echo-v2.8.0.apk",
+  "sha256": "7d10f34b0922c3ee549dd61a014ccb2241090e4b2d5f4be63ff34c21bd08e1ab",
+  "changelog": "Echo v2.8.0: Photo, video, audio, and voice status scheduling + in-app voice recording."
 }
